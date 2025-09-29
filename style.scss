@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    background-color: black;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    .wrapper {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+
+
+    }
+
+
+
+    ul {
+        display: flex;
+        gap: 29px;
+        color: white;
+        list-style: none;
+        font-size: 30px;
+    }
+
+    .stren {
+        display: flex;
+        gap: 24px;
+        align-items: center;
+        color: white;
+    }
+
+    button {
+        width: 175px;
+        height: 50px;
+        border-radius: 15px;
+        background-color: #fff;
+    }
+
+    select {
+        background-color: black;
+        color: white;
+        border: none;
+        border-radius: 10px;
+    }
+
+    .wrapper2 {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        padding: 100px;
+
+        justify-content: center;
+    }
+
+    .butt {
+        width: 352px;
+        height: 240px;
+        background-color: #232028;
+        color: white;
+        text-align: center;
+        border-radius: 32px;
+    }
+
+    .Gojo {
+        align-items: center;
+    }
+
+
+
+
+}
+
+.novda :hover {
+    background-color: #BFAFF2;
+    color: #fff;
+}
+
+.servis {
+    background-color: black;
+}
+
+.futer-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+
+    a {
+        text-decoration: none;
+    }
+
+    ul {
+        list-style: none;
+        align-items: center;
+    }
+
+
+}
+
+body {
+    background-color: black;
+}
+
+footer {
+    background-color: #232028;
+    color: white;
+
+    ul a {
+        color: white;
+    }
+}

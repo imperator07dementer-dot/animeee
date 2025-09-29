@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  background-color: black;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.container .wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+.container ul {
+  display: flex;
+  gap: 29px;
+  color: white;
+  list-style: none;
+  font-size: 30px;
+}
+.container .stren {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  color: white;
+}
+.container button {
+  width: 175px;
+  height: 50px;
+  border-radius: 15px;
+  background-color: #fff;
+}
+.container select {
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 10px;
+}
+.container .wrapper2 {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 100px;
+  justify-content: center;
+}
+.container .butt {
+  width: 352px;
+  height: 240px;
+  background-color: #232028;
+  color: white;
+  text-align: center;
+  border-radius: 32px;
+}
+.container .Gojo {
+  align-items: center;
+}
+
+.novda :hover {
+  background-color: #BFAFF2;
+  color: #fff;
+}
+
+.servis {
+  background-color: black;
+}
+
+.futer-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+}
+.futer-wrapper a {
+  text-decoration: none;
+}
+.futer-wrapper ul {
+  list-style: none;
+  align-items: center;
+}
+
+body {
+  background-color: black;
+}
+
+footer {
+  background-color: #232028;
+  color: white;
+}
+footer ul a {
+  color: white;
+}/*# sourceMappingURL=style.css.map */
